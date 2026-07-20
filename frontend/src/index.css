@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  /* GramSetu AI agri-fintech palette */
+  --color-forest: #1e5631;
+  --color-forest-dark: #123a20;
+  --color-moss: #8cbf3f;
+  --color-gold: #e8b23a;
+  --color-ink: #12261f;
+  --color-cream: #f4f1e8;
+
+  --color-status-green: #2e7d32;
+  --color-status-green-bg: #e8f5e9;
+  --color-status-amber: #f59e0b;
+  --color-status-amber-bg: #fef3c7;
+  --color-status-red: #dc2626;
+  --color-status-red-bg: #fee2e2;
+
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+}
+
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--color-forest) 40%, transparent);
+  border-radius: 999px;
+}
